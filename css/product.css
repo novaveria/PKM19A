@@ -1,0 +1,104 @@
+.hero-title{
+    padding: 14rem 0 0 0;
+    text-align: center;
+}
+
+.hero-title h1{
+    font-weight: 600;
+    font-size: 2.25rem;
+}
+.container-product {
+    padding: 5rem 18% 14rem 18%;
+}
+
+.container-product {
+    /* ...existing code... */
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s cubic-bezier(.4,2,.3,1), transform 0.8s cubic-bezier(.4,2,.3,1);
+    will-change: opacity, transform;
+}
+
+.container-product.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.container-product-img{
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+/* Tambahkan ini agar isi di tengah */
+    gap: 1.5rem;
+    margin-bottom: 0;
+    flex-wrap: wrap;
+    border-bottom: none;
+}
+
+.container-product-img .container-product-img-image{
+    width: 50%;
+    display: flex;
+    align-items: right;
+    justify-content: right;
+}
+.container-product-img img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.container-product-img .container-product-img-desc{
+    max-width: 600px;
+}
+
+.container-product-img-desc h2{
+    font-size: 2.25rem;
+    font-weight: 600;
+}
+
+.container-product-img-desc p{
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+.container-product-desc{
+    padding: 1.5rem 2rem;
+}
+.container-product-desc h2{
+    font-size: 2.25rem;
+    font-weight: 600;
+}
+
+.container-product-desc p{
+    font-size: 1.2rem;
+}
+
+.container-product-desc ul {
+    padding: 1.2rem 0;
+    font-size: 1.2rem;
+    margin-left: 1.2rem;
+    line-height: 1.5;
+}
+
+.container-product-desc ul li{
+    font-weight: 700;
+}
+
+.container-product .container-product-arrow{
+    padding: 3.5rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container-product .container-product-arrow-key a{
+    display: flex;
+    color: black;
+}
+
+.container-product .container-product-arrow-key .arrow-key-title{
+    font-weight: 200;
+}
+

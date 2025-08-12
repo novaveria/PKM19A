@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutorial</title>
+  <link rel="icon" href="../favicon/favicon.ico" type="image/x-icon">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9fbfd;
+    }
+
+    .hero   {
+        padding: 20rem 20%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        color: black;
+    }
+    .hero h1{
+        text-align: left;
+        margin-bottom: 0;
+        font-weight: 600;
+    }
+
+    .hero p{
+      font-size: 1.25rem;
+      font-weight: 400;
+    }
+
+    h1 {
+      font-size: 8rem;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+
+    .container-list {
+    width: 50%;
+    display: flex;
+    justify-content: left;
+    text-align: left;
+    padding: 2.5rem 5rem;
+    box-sizing: border-box;
+    background-color:#d9d9d9;
+    /* border: 2px solid red; */
+  }
+
+  .container-list.right {
+    justify-content: flex-end;
+    text-align: left;
+    margin-left: auto;
+    padding: 5rem 2rem 5rem 5rem; /* padding kanan saja */
+    margin-top: 5rem;
+  }
+
+  .container-list {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s cubic-bezier(.4,2,.3,1), transform 0.8s cubic-bezier(.4,2,.3,1);
+    will-change: opacity, transform;
+}
+
+.container-list.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+    ol .num{
+      margin: 0;
+      padding: 0;
+      font-weight: bold;
+      font-size: 1.25rem;
+      line-height: 3;
+    }
+    .lists ul li{
+    line-height: 2;
+    font-size: 1.25rem;
+    }
+
+
+    /* Responsif */
+    @media (max-width: 768px) {
+      .step {
+        flex: 1 1 calc(50% - 30px);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .step {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+  <!-- link style css -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- link icons feather-->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+  <!-- navbar start -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="/img/TAWASPRAY.png" alt="logo.png">
+        </a>
+        <div class="navbar-nav">
+            <a href="index.html" class="nav-menu" style="opacity: 50%;">Home</a>
+            <a href="about.html" class="nav-menu" style="opacity: 50%;">About</a>
+            <a href="tutor.html" class="nav-menu">Tutorial</a>
+        </div>
+
+        <div class="navbar-extra">
+            <a href="#" id="hamburger-menu" class="nav-menu"> <i data-feather="menu"></i> </a>
+        </div>
+    </nav>
+    <!--navbar end-->
+    <header class="hero">
+        <h1>HOW</h1>
+        <p>Here’s how to use and how to make tawas homemade!</p>
+    </header>
+
+    <section class="main-lists">
+    <div class="container-list">
+      <div class="lists">
+
+        <h2>BAHAN UTAMA:</h2>
+        
+        <ul>
+          <li>Tawas(Alum powder) - 1 sdm</li>
+          <li>Air matang/hangat - 100 ml</li>
+          <li>Gliserin nabati (opsional, untuk kelembapan) - 1/2 sdt</li>
+          <li>Ekstrak kulit buah (pewangi alami)</li>
+          <li>Pilih salah satu:</li>
+          <li>Kulit jeruk nipis/lemon/mandarin(kering atau segar)</li>
+          <li>Kulit melon(untuk efek segar  dan lembut)</li>
+        </ul>
+<br>
+        <h2>ALAT:</h2>
+        <ul>
+          <li>Botol sprite(100 ml)</li>
+          <li>Panci kecil</li>
+          <li>Saringan kain/kopi</li>
+          <li>Sendok dan corong</li>
+        </ul>
+      </ol>
+      </div>
+    </div>  
+
+    <div class="container-list right">
+      <div class="lists">
+      <ol>
+        <li class="num">Membuat Ekstrak Kulit Buah</li>
+        
+        <ul>
+          <li>Rebus ringan</li>
+          <li>Ambil kulit buah</li>
+          <li>Cuci bersih, lalu potong kecil-kecil</li>
+          <li>Rebus dengan 100 ml air selama +- 10 menit</li>
+          <li>Biarkan dingin, lalu saring airnya</li>
+        </ul>
+        
+        <li class="num">Melarutkan Tawas</li>
+        <ul>
+          <li>Ambil 1 sdm bubuk tawas</li>
+          <li>Campurkan air ke dalam air rebusan ekstrak kulit buah sebelumnya</li>
+          <li>Aduk hingga benar-benar larut</li>
+          <li>Tambahkan gliserin jika ingin efek lembut di kulit</li>
+        </ul>
+
+        <li class="num">Penyimpanan</li>
+        <ul>
+          <li>Tuang larutan ke dalam botol spray</li>
+          <li>Simpan di tempat sejuk dan kering</li>
+          <li>Tahan +- 2 minggu tanpa pengawet (bisa lebih lama jika disimpan di dalam kulkas)</li>
+        </ul>
+      </ol>
+      </div>
+    </div>
+  </section>
+
+
+  <!--Footer start-->
+        <footer class="footer">
+            <div class="container-footer">
+                <img src="img/TAWASPRAY.png" alt="">
+                <h2>&copy Copyright TawasSpray All Rights Reserved Designed by Group 19 </h2>
+            </div>  
+        </footer>
+    <!--footer end-->
+
+  
+    <script src="js/script.js"></script>
+      <!-- Feather Icons -->
+    <script>
+        feather.replace();
+    </script>
+
+</body>
+</html>
